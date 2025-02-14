@@ -22,3 +22,38 @@ Frontend: Aidan will design login and homepage UI.
 API: Jeremias will create endpoints for product listings.
 Docs: Cameron will update the README and work on IEEE SRS.
 GitHub: Andrew will manage repo structure, issues, and pull requests
+
+# Meeting 2 - Sprint 1
+Date: February 11, 2025
+Time: 6:30 PM
+Location: Butler 103
+Attendees:
+
+Andrew Moore 
+Jacob Frayser 
+Aidan Scahill 
+Jeremias Conerly 
+
+# Topics Discussed
+Finalizing of the SRS document and assigning issues to be created
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
