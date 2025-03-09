@@ -17,8 +17,8 @@ Activity diagrams illustrate the step-by-step workflow for key system processes.
 ## Order Management Activity Diagram
 [[images/Order Management Activity Diagram.jpg]]
 
-## Product Listings & Search Activity Diagram
-[[images/Product Listings & Search Activity Diagram.jpg]]
+## Add To Cart Activity Diagram
+[[images/Add To Cart Activity Diagram.jpg]]
 
 # State Diagrams
 State diagrams show the various states of a system component and transitions between them.
