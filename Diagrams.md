@@ -1,6 +1,6 @@
 # Architecture Diagram
 
-![Architecture Diagram](images/Architecture Design Diagram.jpg)
+![Architecture Diagram](images/Architecture%20Design%20Diagram.jpg)
 
 # Activity Diagrams
 Activity diagrams illustrate the step-by-step workflow for key system processes.
