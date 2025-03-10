@@ -1,6 +1,6 @@
 # Architecture Diagram
 
-![Architecture Diagram]("images/Architecture Design Diagram.jpg")
+![Architecture Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/Architecture%20Design%20Diagram.jpg)
 
 # Activity Diagrams
 Activity diagrams illustrate the step-by-step workflow for key system processes.
