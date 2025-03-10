@@ -48,7 +48,7 @@ Sequence diagrams visualize the interaction between system components over time.
 ![User Registration Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/User%20Registration%20Sequence%20Diagram.jpg)
 
 ## User Checkout Sequence Diagram
-![User Checkout Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/User%20Checkout%20Sequence%20Diagram.jpg)
+![User Checkout Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/User%20Checkout%20Sequence%20Diagrams.jpg)
 
 ## Order Management Sequence Diagram
 ![Order Management Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/Order%20Management%20Sequence%20Diagram.jpg)
