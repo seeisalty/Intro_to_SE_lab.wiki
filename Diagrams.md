@@ -54,7 +54,7 @@ Sequence diagrams visualize the interaction between system components over time.
 ![Order Management Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/Order%20Management%20Sequence%20Diagram.jpg)
 
 ## Add To Cart Sequence Diagram
-![Add To Cart Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/Product%20Listings%20&%20Search%20Sequence%20Diagram.jpg)
+![Add To Cart Sequence Diagram](https://raw.githubusercontent.com/seeisalty/Intro_to_SE_lab/main/images/Add%20To%20Cart%20Sequence%20Diagram.jpg)
 
 # Component-Level Design Diagrams
 These diagrams break down the system into its core components for better understanding.
